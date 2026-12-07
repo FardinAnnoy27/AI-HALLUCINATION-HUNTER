@@ -1,6 +1,5 @@
-import { StrictMode } from 'react';
-import { createRoot } from 'react-dom/client';
-import App from './App';
-import './styles.css';
+import { ARCADE_HTML } from './arcadeMarkup';
 
-createRoot(document.getElementById('root')!).render(<StrictMode><App /></StrictMode>);
+document.open();
+document.write(ARCADE_HTML);
+document.close();
